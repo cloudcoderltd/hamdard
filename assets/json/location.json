@@ -1,0 +1,50 @@
+[
+  {
+    "details": "We operate more than 300 centers across the Rangpur Division. For detailed information about our centers, please visit our healthcare page.",
+    "top": "19%",
+    "left": "25%",
+    "url":"./healthcare-center"
+  },
+  {
+    "details": "We operate more than 300 centers across the Rajshahi Division. For detailed information about our centers, please visit our healthcare page.",
+    "top": "37%",
+    "left": "21%",
+    "url":"./healthcare-center"
+  },
+  {
+    "details": "We operate more than 300 centers across the Mymensingh Division. For detailed information about our centers, please visit our healthcare page.",
+    "top": "31%",
+    "left": "51%",
+    "url":"./healthcare-center"
+  },
+  {
+    "details": "We operate more than 300 centers across the Sylhet Division. For detailed information about our centers, please visit our healthcare page.",
+    "top": "36%",
+    "left": "77%",
+    "url":"./healthcare-center"
+  },
+  {
+    "details": "We operate more than 300 centers across the Dhaka Division. For detailed information about our centers, please visit our healthcare page.",
+    "top": "52%",
+    "left": "45%",
+    "url":"./healthcare-center"
+  },
+  {
+    "details": "We operate more than 300 centers across the Chottrogram Division. For detailed information about our centers, please visit our healthcare page.",
+    "top": "60%",
+    "left": "73%",
+    "url":"./healthcare-center"
+  },
+  {
+    "details": "We operate more than 300 centers across the Barisal Division. For detailed information about our centers, please visit our healthcare page.",
+    "top": "66%",
+    "left": "50%",
+    "url":"./healthcare-center"
+  },
+  {
+    "details": "We operate more than 300 centers across the Khulna Division. For detailed information about our centers, please visit our healthcare page.",
+    "top": "61%",
+    "left": "28%",
+    "url":"./healthcare-center"
+  }
+]

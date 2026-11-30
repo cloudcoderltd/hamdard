@@ -1,0 +1,20 @@
+RewriteEngine On
+ErrorDocument 404 https://hamdard.com.bd/error
+# ---------------------------------------
+# 3️⃣ Remove .php extension (SEO friendly)
+# ---------------------------------------
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s([^.]+)\.php [NC]
+RewriteRule ^ %1 [R=301,L]
+
+# ---------------------------------------
+# 4️⃣ Serve .php when extension hidden
+# ---------------------------------------
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^ %{REQUEST_URI}.php [L]
+
+# php -- BEGIN cPanel-generated handler, do not edit
+# Set the “ea-php84” package as the default “PHP” programming language.
+<IfModule mime_module>
+  AddHandler application/x-httpd-ea-php84___lsphp .php .php8 .phtml
+</IfModule>
+# php -- END cPanel-generated handler, do not edit
