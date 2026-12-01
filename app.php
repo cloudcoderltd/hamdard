@@ -710,7 +710,7 @@ $(function(){
 		$('#slots_container').html('');
 		$('#slots_message').text('Loading available slots...');
 		const doctorId = '<?php echo $physician_details["_id"]; ?>';
-		const url = 'http://128.199.228.245:3000/api/appointments/slots/' + encodeURIComponent(doctorId) + '?date=' + encodeURIComponent(dateStr);
+		const url = '<?=$API_URL;?>/api/appointments/slots/' + encodeURIComponent(doctorId) + '?date=' + encodeURIComponent(dateStr);
 		$.ajax({ url: url, method: 'GET', success: function(res){
 			$('#slots_message').text('');
 			const slots = res?.data?.slots || [];
@@ -826,7 +826,7 @@ $(function(){
 
 		Swal.fire({ title: 'Booking...', didOpen: () => Swal.showLoading(), allowOutsideClick: false });
 		$.ajax({
-			url: 'http://128.199.228.245:3000/api/appointments/platform',
+			url: '<?=$API_URL;?>/api/appointments/platform',
 			method: 'POST',
 			contentType: 'application/json',
 			headers: USER_TOKEN ? { 'Authorization': 'Bearer ' + USER_TOKEN } : {},
